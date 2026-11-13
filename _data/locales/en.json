@@ -798,7 +798,7 @@
           "text": "See who is currently available before you start the next conversation."
         },
         {
-          "title": "Focused Android utility",
+          "title": "Focused utility",
           "text": "A simple, practical companion designed for everyday communication."
         }
       ],
@@ -807,8 +807,8 @@
       "detailLabel": "App Details",
       "backLabel": "Back to Apps",
       "availabilityTitle": "Available On",
-      "availabilityText": "Currently published as an Android app on Google Play.",
-      "metaDescription": "Availabell is Aralel’s Android app for sharing call availability with family, teams, and contacts."
+      "availabilityText": "Available as an Android app on Google Play, as an iPhone beta on TestFlight, and on the web at availabell.aralel.com.",
+      "metaDescription": "Availabell is Aralel’s app for sharing call availability with family, teams, and contacts, on Android, iPhone (beta) and the web."
     },
     "cyrus-cylinder": {
       "name": "Cyrus Cylinder",
@@ -1325,10 +1325,10 @@
     "health-in-key": {
       "name": "Health In Key",
       "category": "Health",
-      "shortSummary": "Coming soon: medical records, medicines and sharing with family or doctors, all in one place.",
+      "shortSummary": "Your personal medical records, vitals and health history in one private place.",
       "heroTitle": "Your health records, organised in one key place",
-      "heroText": "Health In Key is a personal health record we are building. Store medical documents, keep track of the medicines you take now and took before, and share the right information with relatives or a doctor for a second opinion.",
-      "description": "Upload PDFs, images and notes, and group them by visit, topic or person. Keep a timeline of current and past medicines so nothing gets forgotten in an emergency or with a new doctor. When someone needs to see your records, put together a share pack with exactly what they need, such as current medicines, allergies and recent lab results, and leave out the rest. Health In Key is in development. The website shows where the product is heading.",
+      "heroText": "Health In Key keeps your family's health information organised, private and always at hand, even offline. Store medical documents, keep track of the medicines you take now and took before, and share the right information with relatives or a doctor for a second opinion.",
+      "description": "Upload PDFs, images and notes, and group them by visit, topic or person. Keep a timeline of current and past medicines so nothing gets forgotten in an emergency or with a new doctor. When someone needs to see your records, put together a share pack with exactly what they need, such as current medicines, allergies and recent lab results, and leave out the rest. Health In Key is available on Google Play and as a web app at healthinkey.com.",
       "highlights": [
         {
           "title": "Medical record hub",
@@ -1348,8 +1348,8 @@
       "detailLabel": "About the Project",
       "backLabel": "Back to apps",
       "availabilityTitle": "Status",
-      "availabilityText": "In development. More at healthinkey.com.",
-      "metaDescription": "Health In Key is an upcoming personal health record by Aralel: organise medical documents, track your medicines and share selected information with family or doctors."
+      "availabilityText": "Available on Google Play and on the web at healthinkey.com.",
+      "metaDescription": "Health In Key is a personal health record by Aralel: organise medical documents, track your medicines and share selected information with family or doctors. Available on Google Play and on the web."
     },
     "arta-text": {
       "name": "Arta Text",

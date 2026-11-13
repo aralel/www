@@ -2,6 +2,24 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-11-13
+  product: health-in-key
+  de:
+    title: "Health In Key jetzt bei Google Play und im Web"
+    text: "Health In Key, die persönliche Gesundheitsakte: Arztunterlagen ablegen und nach Termin, Thema oder Person ordnen, Medikamente aktuell und früher festhalten und Freigabepakete für Familie oder Ärzte zusammenstellen. Die App ist bei Google Play erhältlich, die Web-App läuft unter healthinkey.com."
+  en:
+    title: "Health In Key is now on Google Play and the web"
+    text: "Health In Key, the personal health record: store medical documents and group them by visit, topic or person, keep track of current and past medicines, and put together share packs for family or doctors. The app is available on Google Play, and the web app runs at healthinkey.com."
+
+- date: 2026-11-13
+  product: availabell
+  de:
+    title: "Availabell jetzt für iPhone (Beta) und im Web"
+    text: "Availabell zeigt, wann Familie, Teams oder Freunde für einen Anruf frei sind, jetzt auch auf dem iPhone: Die Beta ist bei TestFlight offen. Die Web-Version unter availabell.aralel.com zeigt die neue Startseite. Die App bleibt kostenlos und braucht weder Konto noch Telefonnummer."
+  en:
+    title: "Availabell is now on iPhone (beta) and the web"
+    text: "Availabell shows when family, teams or friends are free for a call, now on iPhone too: the beta is open on TestFlight. The web version at availabell.aralel.com has a new landing page. The app stays free and needs no account or phone number."
+
 - date: 2026-11-07
   product: voice-following-teleprompter
   de:

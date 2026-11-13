@@ -798,7 +798,7 @@
           "text": "Sehen Sie schneller, wer in Ihrer Runde gerade erreichbar ist, bevor Sie den nächsten Anruf starten."
         },
         {
-          "title": "Leichtgewichtig auf Android",
+          "title": "Leichtgewichtig und fokussiert",
           "text": "Ein fokussiertes Tool ohne unnötige Komplexität, direkt für den Alltag gebaut."
         }
       ],
@@ -807,8 +807,8 @@
       "detailLabel": "App-Details",
       "backLabel": "Zur Apps-Übersicht",
       "availabilityTitle": "Verfügbar auf",
-      "availabilityText": "Derzeit als Android-App bei Google Play veröffentlicht.",
-      "metaDescription": "Availabell ist Aralels App zum Teilen der eigenen Erreichbarkeit mit Familie, Teams und Kontakten."
+      "availabilityText": "Als Android-App bei Google Play, als iPhone-Beta bei TestFlight und im Web unter availabell.aralel.com.",
+      "metaDescription": "Availabell ist Aralels App zum Teilen der eigenen Erreichbarkeit mit Familie, Teams und Kontakten, für Android, iPhone (Beta) und im Web."
     },
     "cyrus-cylinder": {
       "name": "Cyrus Cylinder",
@@ -1325,10 +1325,10 @@
     "health-in-key": {
       "name": "Health In Key",
       "category": "Gesundheit",
-      "shortSummary": "Demnächst: Arztunterlagen, Medikamente und Teilen mit Familie oder Ärzten an einem Ort.",
+      "shortSummary": "Ihre Arztunterlagen, Medikamente und Vitalwerte, privat an einem Ort.",
       "heroTitle": "Ihre Gesundheitsunterlagen, geordnet an einem zentralen Ort",
-      "heroText": "Health In Key ist eine persönliche Gesundheitsakte, an der wir arbeiten. Medizinische Dokumente ablegen, aktuelle und frühere Medikamente festhalten und die richtigen Informationen mit Angehörigen oder einer Ärztin bzw. einem Arzt für eine Zweitmeinung teilen.",
-      "description": "PDFs, Bilder und Notizen hochladen und nach Termin, Thema oder Person ordnen. Eine Zeitleiste aktueller und früherer Medikamente sorgt dafür, dass im Notfall oder bei neuen Ärzten nichts vergessen wird. Wenn jemand Ihre Unterlagen sehen soll, stellen Sie ein Freigabepaket mit genau dem Nötigen zusammen – etwa aktuelle Medikamente, Allergien und neue Laborwerte – und lassen den Rest weg. Health In Key befindet sich in Entwicklung. Die Website zeigt, wohin das Produkt geht.",
+      "heroText": "Health In Key hält die Gesundheitsinformationen Ihrer Familie geordnet, privat und jederzeit griffbereit, auch offline. Medizinische Dokumente ablegen, aktuelle und frühere Medikamente festhalten und die richtigen Informationen mit Angehörigen oder einer Ärztin bzw. einem Arzt für eine Zweitmeinung teilen.",
+      "description": "PDFs, Bilder und Notizen hochladen und nach Termin, Thema oder Person ordnen. Eine Zeitleiste aktueller und früherer Medikamente sorgt dafür, dass im Notfall oder bei neuen Ärzten nichts vergessen wird. Wenn jemand Ihre Unterlagen sehen soll, stellen Sie ein Freigabepaket mit genau dem Nötigen zusammen – etwa aktuelle Medikamente, Allergien und neue Laborwerte – und lassen den Rest weg. Health In Key gibt es bei Google Play und als Web-App unter healthinkey.com.",
       "highlights": [
         {
           "title": "Zentrale Gesundheitsakte",
@@ -1348,8 +1348,8 @@
       "detailLabel": "Über das Projekt",
       "backLabel": "Zur Apps-Übersicht",
       "availabilityTitle": "Status",
-      "availabilityText": "In Entwicklung. Mehr unter healthinkey.com.",
-      "metaDescription": "Health In Key ist eine kommende persönliche Gesundheitsakte von Aralel: Arztunterlagen ordnen, Medikamente festhalten und Ausgewähltes mit Familie oder Ärzten teilen."
+      "availabilityText": "Bei Google Play und im Web unter healthinkey.com verfügbar.",
+      "metaDescription": "Health In Key ist eine persönliche Gesundheitsakte von Aralel: Arztunterlagen ordnen, Medikamente festhalten und Ausgewähltes mit Familie oder Ärzten teilen. Verfügbar bei Google Play und im Web."
     },
     "arta-text": {
       "name": "Arta Text",

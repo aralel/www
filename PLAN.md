@@ -2,6 +2,17 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-11-13
+
+**Prompt:** "we have a new app https://play.google.com/store/apps/details?id=com.healthinkey.app with web app in https://www.healthinkey.com also availabell has new landing website https://availabell.aralel.com and also in ios https://testflight.apple.com/join/4U3maCF3"
+
+**Done:**
+- Health In Key: `comingSoon` removed; `android` platform and Google Play link added; privacy link from the Play listing; DE/EN copy rewritten from the Play listing and healthinkey.com (was "in development"); QR codes, share images, news item. Logged under `[0.23.3]`.
+- Availabell: `iphone` platform with the TestFlight link, `website` platform with `availabell.aralel.com`; DE/EN availability text and meta description, highlight title (Android-only wording removed), share images, news item.
+- Build and `check-site.mjs _site` pass (23 products, 110 pages); both product pages render the new links.
+- `store-sync.mjs` reverted for the teleprompter App Store name (unrelated change). Flagged: Play app `com.ehsana.app` is published but not in the catalog.
+- Not done: Health In Key screenshots (none cached yet); the Availabell privacy link still points to aralel.com (the new site has its own `/privacy`).
+
 ## 2026-11-07
 
 **Prompt:** "teleprompter is published in android too https://play.google.com/store/apps/details?id=com.aralel.teleprompter"

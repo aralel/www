@@ -414,6 +414,16 @@
       }
     ]
   },
+  "llm-on-demand": {
+    "storeNames": {
+      "appStore": "LLM Grid Worker"
+    }
+  },
+  "health-in-key": {
+    "storeNames": {
+      "googlePlay": "Health In Key"
+    }
+  },
   "arta-text": {
     "storeNames": {
       "googlePlay": "Arta Text"

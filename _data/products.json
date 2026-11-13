@@ -28,14 +28,16 @@
       "type": "app",
       "hidden": false,
       "front_page": false,
-      "platforms": ["android"],
+      "platforms": ["android", "iphone", "website"],
       "accent": "#d9485f",
       "accentStrong": "#8b1e33",
       "iconUrl": "/images/products/availabell.png",
       "iconSourceUrl": "https://play-lh.googleusercontent.com/MGy2xuFSsg9mDG7z_pG4H5gPaaQSHx75Ydl3Z3LGYsg_9tv7i-_ZRdlodGz1ppZ4uj2jbNsedw1xl0lH9A-5Rg",
       "stores": {
-        "googlePlay": "https://play.google.com/store/apps/details?id=com.codehospital.availabell"
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.codehospital.availabell",
+        "testFlight": "https://testflight.apple.com/join/4U3maCF3"
       },
+      "websiteUrl": "https://availabell.aralel.com",
       "privacyUrl": {
         "de": "https://www.aralel.com/apps/availabell-privacy.html",
         "en": "https://www.aralel.com/apps/availabell-privacy.html"
@@ -378,15 +380,20 @@
       "type": "app",
       "hidden": false,
       "front_page": false,
-      "comingSoon": true,
       "schemaCategory": "HealthApplication",
-      "platforms": ["website"],
+      "platforms": ["android", "website"],
       "accent": "#1f7ae0",
       "accentStrong": "#0d3b78",
       "iconUrl": "/images/products/health-in-key.png",
       "iconSourceUrl": "",
-      "stores": {},
-      "websiteUrl": "https://www.healthinkey.com"
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.healthinkey.app"
+      },
+      "websiteUrl": "https://www.healthinkey.com",
+      "privacyUrl": {
+        "de": "https://www.healthinkey.com/privacy",
+        "en": "https://www.healthinkey.com/privacy"
+      }
     },
     {
       "slug": "arta-text",
