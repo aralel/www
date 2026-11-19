@@ -6,3 +6,5 @@ _site/
 .jekyll-cache/
 node_modules/
 .lighthouseci/
+.kiro
+.ruby-lsp

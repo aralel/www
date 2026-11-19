@@ -1437,6 +1437,35 @@
       "availabilityTitle": "Available on",
       "availabilityText": "Available for Android on Google Play. The beta for iPhone and Apple Watch is open on TestFlight.",
       "metaDescription": "Adenal is Aralel's free caffeine and sleep tracker: see how much caffeine is in your body, when it is safe to sleep, and how your coffee timing affects your sleep."
+    },
+    "abgin": {
+      "name": "Abgin",
+      "category": "Puzzle",
+      "shortSummary": "A calm mirror puzzle: one swipe moves a piece and its reflection, and both have to reach home on the same move.",
+      "heroTitle": "One swipe, two worlds",
+      "heroText": "Abgin is a calm puzzle game about reflections. Above the water an amber piece, below it its teal reflection. Every swipe moves both: up and down together, left and right mirrored. Bring both to their rings on the same move.",
+      "description": "It sounds simple until a wall stops one piece but not the other, and every level becomes a small riddle. Five chapters grow from 4×4 to 8×8 boards and each adds one new idea: walls, pits, ice, switches that open doors on the other board, and swap tiles that trade the pieces' places. A new daily puzzle arrives at midnight, so you can build a streak and keep it for a few stars when you miss a day. Every level is proven solvable by a solver, which also sets its par; solve in par for three stars. Unlimited undo and restart, and a short ad shows the best next move when you want a hint. No timers, no lives, no account, and it plays offline. Free, with a small banner ad and no in-app purchases.",
+      "highlights": [
+        {
+          "title": "Two boards, one swipe",
+          "text": "Up and down move both pieces the same way, left and right are mirrored. Learned in a minute, deeper with every chapter."
+        },
+        {
+          "title": "Five chapters and a daily puzzle",
+          "text": "Walls, pits, ice, switches and doors, swap tiles, plus a fresh puzzle every day to keep your streak going."
+        },
+        {
+          "title": "Calm by design",
+          "text": "Every level is solvable, with par set by a solver, unlimited undo, no timers or lives, and support for screen readers, larger text and reduced motion."
+        }
+      ],
+      "primaryCta": "Get it on Google Play",
+      "privacyLabel": "Privacy Policy",
+      "detailLabel": "Game Details",
+      "backLabel": "Back to Games",
+      "availabilityTitle": "Available on",
+      "availabilityText": "Available for Android on Google Play. The iPhone beta is open on TestFlight, and the App Store release is coming soon. More at abgin.aralel.com.",
+      "metaDescription": "Abgin is Aralel's free, calm mirror puzzle game: one swipe moves a piece and its reflection on two boards. Five chapters and a daily puzzle, for Android and iPhone (beta)."
     }
   },
   "languagePrompt": {

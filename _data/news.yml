@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-11-19
+  product: abgin
+  de:
+    title: "Neues Spiel: Abgin bei Google Play"
+    text: "Abgin ist ein ruhiges Spiegel-Puzzle: Ein Wisch bewegt eine Figur über dem Wasser und ihr Spiegelbild darunter, nach oben und unten gemeinsam, nach links und rechts gespiegelt. Fünf Kapitel, ein tägliches Rätsel, keine Zeitlimits. Kostenlos bei Google Play, die iPhone-Beta ist bei TestFlight offen."
+  en:
+    title: "New game: Abgin is on Google Play"
+    text: "Abgin is a calm mirror puzzle: one swipe moves a piece above the water and its reflection below, up and down together, left and right mirrored. Five chapters, a daily puzzle, no timers. Free on Google Play, and the iPhone beta is open on TestFlight."
+
 - date: 2026-11-13
   product: health-in-key
   de:

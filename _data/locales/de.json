@@ -1437,6 +1437,35 @@
       "availabilityTitle": "Verfügbar auf",
       "availabilityText": "Verfügbar für Android bei Google Play. Die Beta für iPhone und Apple Watch ist bei TestFlight offen.",
       "metaDescription": "Adenal ist Aralels kostenloser Koffein- und Schlaf-Tracker: Sehen Sie, wie viel Koffein in Ihrem Körper ist, wann Sie gut einschlafen können und wie sich der Zeitpunkt Ihres Kaffees auf Ihren Schlaf auswirkt."
+    },
+    "abgin": {
+      "name": "Abgin",
+      "category": "Puzzle",
+      "shortSummary": "Ein ruhiges Spiegel-Puzzle: Ein Wisch bewegt eine Figur und ihr Spiegelbild, und beide müssen mit demselben Zug ins Ziel.",
+      "heroTitle": "Ein Wisch, zwei Welten",
+      "heroText": "Abgin ist ein ruhiges Puzzlespiel über Spiegelungen. Über dem Wasser eine bernsteinfarbene Figur, darunter ihr türkisfarbenes Spiegelbild. Jeder Wisch bewegt beide: nach oben und unten gemeinsam, nach links und rechts gespiegelt. Bringen Sie beide mit demselben Zug in ihre Ringe.",
+      "description": "Das klingt einfach, bis eine Wand die eine Figur aufhält und die andere nicht, und jedes Level wird zu einem kleinen Rätsel. Fünf Kapitel wachsen von 4×4- bis zu 8×8-Feldern, und jedes bringt eine neue Idee: Wände, Gruben, Eis, auf dem man weiterrutscht, Schalter, die Türen auf dem anderen Feld öffnen, und Tauschfelder, die die Plätze der Figuren tauschen. Um Mitternacht kommt ein neues Tagesrätsel: Bauen Sie eine Serie auf und retten Sie sie mit ein paar Sternen, wenn Sie einen Tag verpassen. Jedes Level ist von einem Löser nachweislich lösbar, der auch das Par festlegt; wer im Par löst, bekommt drei Sterne. Unbegrenztes Rückgängigmachen und Neustarten, und wer einen Tipp möchte, sieht nach einer kurzen Werbung den besten nächsten Zug. Keine Zeitlimits, keine Leben, kein Konto, und es läuft offline. Kostenlos, mit einem kleinen Werbebanner und ohne In-App-Käufe.",
+      "highlights": [
+        {
+          "title": "Zwei Felder, ein Wisch",
+          "text": "Nach oben und unten bewegen sich beide Figuren gleich, nach links und rechts gespiegelt. In einer Minute gelernt, mit jedem Kapitel kniffliger."
+        },
+        {
+          "title": "Fünf Kapitel und ein Tagesrätsel",
+          "text": "Wände, Gruben, Eis, Schalter und Türen, Tauschfelder und jeden Tag ein neues Rätsel für Ihre Serie."
+        },
+        {
+          "title": "Entspannt gestaltet",
+          "text": "Jedes Level ist lösbar, das Par legt ein Löser fest, Rückgängig ohne Limit, keine Zeitlimits oder Leben, dazu Unterstützung für Screenreader, größere Schrift und reduzierte Bewegung."
+        }
+      ],
+      "primaryCta": "Bei Google Play laden",
+      "privacyLabel": "Datenschutz",
+      "detailLabel": "Spiel-Details",
+      "backLabel": "Zur Spiele-Übersicht",
+      "availabilityTitle": "Verfügbar auf",
+      "availabilityText": "Verfügbar für Android bei Google Play. Die iPhone-Beta ist bei TestFlight offen, der App-Store-Start folgt bald. Mehr unter abgin.aralel.com.",
+      "metaDescription": "Abgin ist Aralels kostenloses, ruhiges Spiegel-Puzzle: Ein Wisch bewegt eine Figur und ihr Spiegelbild auf zwei Feldern. Fünf Kapitel und ein Tagesrätsel, für Android und iPhone (Beta)."
     }
   },
   "languagePrompt": {

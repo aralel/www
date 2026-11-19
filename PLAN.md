@@ -2,6 +2,15 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-11-19
+
+**Prompt:** "we have a new game developed https://play.google.com/store/apps/details?id=com.aralel.abgin https://testflight.apple.com/join/DgAMh4zm https://abgin.aralel.com/"
+
+**Done:**
+- Added **Abgin** (`abgin`, game) with `new-product.mjs`: Google Play + TestFlight links, website and privacy URL, DE/EN copy from the Play listing and website, icon, 4 screenshots from the website (a Play screenshot shows a test ad) + WebP, QR codes, share images, news item. Logged under `[0.24.0]`.
+- Build and `check-site.mjs` (source and `_site`) pass (24 products, 112 pages); page checked at 1280px and 375px (no overflow), all three store badges render.
+- Share images need `NODE_PATH=$HOME/node_modules` here (playwright-core lives in the home folder).
+
 ## 2026-11-13
 
 **Prompt:** "we have a new app https://play.google.com/store/apps/details?id=com.healthinkey.app with web app in https://www.healthinkey.com also availabell has new landing website https://availabell.aralel.com and also in ios https://testflight.apple.com/join/4U3maCF3"

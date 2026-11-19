@@ -257,7 +257,7 @@
       "slug": "navigating-strait-of-hormuz",
       "type": "game",
       "hidden": false,
-      "front_page": true,
+      "front_page": false,
       "platforms": ["iphone"],
       "accent": "#22c55e",
       "accentStrong": "#14532d",
@@ -422,7 +422,7 @@
       "type": "app",
       "schemaCategory": "MultimediaApplication",
       "hidden": false,
-      "front_page": false,
+      "front_page": true,
       "collections": ["private"],
       "platforms": ["iphone", "android", "website"],
       "accent": "#7c3aed",
@@ -458,6 +458,26 @@
       "privacyUrl": {
         "de": "https://adenal.aralel.com/privacy",
         "en": "https://adenal.aralel.com/privacy"
+      }
+    },
+    {
+      "slug": "abgin",
+      "type": "game",
+      "hidden": false,
+      "front_page": true,
+      "platforms": ["iphone", "android", "website"],
+      "accent": "#2a9d8f",
+      "accentStrong": "#0e3b37",
+      "iconUrl": "/images/products/abgin.png",
+      "iconSourceUrl": "https://play-lh.googleusercontent.com/6PITYBNq72aU_d7ZtgTYuOOJ5RT3S_Z7QuS9V28-p66qHCpa5MbxjhZWpYk3ORnx2Ghy0w0rIAFVlJbZMFkVng",
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.abgin",
+        "testFlight": "https://testflight.apple.com/join/DgAMh4zm"
+      },
+      "websiteUrl": "https://abgin.aralel.com",
+      "privacyUrl": {
+        "de": "https://abgin.aralel.com/privacy.html",
+        "en": "https://abgin.aralel.com/privacy.html"
       }
     }
   ]

@@ -5,7 +5,7 @@ locale: en
 page_key: portfolio
 switch_url: /frontpage.html
 ---
-{% assign visible_products = site.data.products.products | where_exp: "product", "product.hidden != true" %}
+{% assign visible_products = site.data.products.products | where_exp: "product", "product.hidden != true" | reverse %}
 {% assign visible_products = visible_products | where: "front_page", true %}
 {% assign apps = visible_products | where: "type", "app" %}
 {% assign games = visible_products | where: "type", "game" %}
