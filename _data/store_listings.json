@@ -288,7 +288,8 @@
   },
   "navigating-strait-of-hormuz": {
     "storeNames": {
-      "appStore": "Hormuz Strait"
+      "appStore": "Hormuz Strait",
+      "googlePlay": "Strait Of Hormuz"
     },
     "screenshots": [
       {

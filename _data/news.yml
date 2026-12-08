@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-08
+  product: navigating-strait-of-hormuz
+  de:
+    title: "Strait of Hormuz jetzt auch für Android"
+    text: "Unser Einhand-Roguelike durch die Straße von Hormus ist jetzt bei Google Play erhältlich: Radar lesen, Minen ausweichen, die Meerenge überstehen. Auf iPhone und iPad weiterhin im App Store."
+  en:
+    title: "Strait of Hormuz is now on Android"
+    text: "Our one-thumb naval survival roguelike is now on Google Play: read your radar, dodge the mines, outlast the strait. It is still available for iPhone and iPad on the App Store."
+
 - date: 2026-11-19
   product: abgin
   de:

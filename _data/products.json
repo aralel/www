@@ -258,7 +258,7 @@
       "type": "game",
       "hidden": false,
       "front_page": false,
-      "platforms": ["iphone"],
+      "platforms": ["iphone", "android"],
       "accent": "#22c55e",
       "accentStrong": "#14532d",
       "iconUrl": "/images/products/navigating-strait-of-hormuz.jpg",
@@ -268,7 +268,8 @@
         "en": "https://strait-of-hormuz.aralel.com/privacy.html"
       },
       "stores": {
-        "appStore": "https://apps.apple.com/us/app/navigating-strait-of-hormuz/id6785057111"
+        "appStore": "https://apps.apple.com/us/app/navigating-strait-of-hormuz/id6785057111",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.straitofhormuz"
       }
     },
     {

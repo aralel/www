@@ -2,6 +2,12 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-08
+
+**Prompt:** "strait of hormuz game is now published on android too https://play.google.com/store/apps/details?id=com.aralel.straitofhormuz"
+
+**Done:** `navigating-strait-of-hormuz` gets the `android` platform and the Google Play link in `_data/products.json`, the Play store name ("Strait Of Hormuz") in `store_listings.json`, DE/EN availability text and meta description naming Android, a news item, and regenerated share images (QR codes unchanged). Jekyll build and `check-site.mjs` (source and `_site`) pass (24 products, 112 pages); the Play link renders on both product pages and the Android page. Logged under `[0.24.1]`.
+
 ## 2026-11-19
 
 **Prompt:** "we have a new game developed https://play.google.com/store/apps/details?id=com.aralel.abgin https://testflight.apple.com/join/DgAMh4zm https://abgin.aralel.com/"
