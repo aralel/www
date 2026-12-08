@@ -3,6 +3,15 @@
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
 - date: 2026-12-08
+  product: ai-usage-menubar
+  de:
+    title: "AI Usage Menubar zeigt jetzt auch ChatGPT, Grok und GitHub Copilot"
+    text: "Unsere Mac-Menüleisten-App zeigt neben Claude jetzt auch die Limits von ChatGPT, Grok und GitHub Copilot: wie viel noch übrig ist und wann das nächste Reset kommt, mit eigenem Tab für jeden Dienst. Sie wählen, welche Dienste in der Menüleiste erscheinen."
+  en:
+    title: "AI Usage Menubar now tracks ChatGPT, Grok and GitHub Copilot"
+    text: "Our Mac menu bar app now shows your ChatGPT, Grok and GitHub Copilot limits next to Claude: how much is left and when the next reset comes, with a tab for each service. You choose which services appear in the menu bar."
+
+- date: 2026-12-08
   product: navigating-strait-of-hormuz
   de:
     title: "Strait of Hormuz jetzt auch für Android"

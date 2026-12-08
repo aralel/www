@@ -926,22 +926,22 @@
     "ai-usage-menubar": {
       "name": "AI Usage Menubar",
       "category": "Developer Tools",
-      "shortSummary": "Keep an eye on your Claude AI message quota right from the Mac menu bar.",
-      "heroTitle": "Monitor your Claude AI limits, live",
-      "heroText": "AI Usage Menubar puts your Claude AI message quota in the macOS menu bar, with a colour-coded progress bar and live daily and weekly reset countdowns, so you never lose track of your remaining usage.",
-      "description": "The app signs in through a secure in-app browser using your existing claude.ai session, so no separate password or API key is required and your credentials are never stored. Choose from seven menu bar display styles, from full percentage and countdown detail down to an icon-only view, and see plan name, tokens consumed, and time until your next reset at a glance.",
+      "shortSummary": "See your Claude, ChatGPT, Grok and GitHub Copilot limits, and when they reset, right in the Mac menu bar.",
+      "heroTitle": "Never hit an AI limit by surprise",
+      "heroText": "AI Usage Menubar shows how much of your Claude, ChatGPT, Grok and GitHub Copilot limits you have left, and exactly when they reset, right in your Mac’s menu bar, colour-coded from green to red as you get close to a limit.",
+      "description": "You sign in to each service in a secure in-app browser, just as you would in Safari: no API keys, and the app never stores your password. Claude shows its 5-hour and weekly limits, ChatGPT its rate-limit windows, Grok the queries left in every mode, and GitHub Copilot its monthly premium-request, chat and code-completion quotas with the reset date. Choose which services appear in the menu bar and pick one of seven display styles, including a compact gauge ring. A 24-hour chart shows how fast you are using your quota, and the app refreshes every 15 seconds to 5 minutes, or not at all while paused. AI Usage Menubar is an independent app and is not affiliated with Anthropic, OpenAI, xAI or GitHub.",
       "highlights": [
         {
-          "title": "Live quota tracking",
-          "text": "Messages used versus your plan limit, shown as a colour-coded progress bar in the menu bar."
+          "title": "Four services at a glance",
+          "text": "Claude, ChatGPT, Grok and GitHub Copilot side by side in the menu bar, each with its own tab in the popup."
         },
         {
-          "title": "Reset countdowns",
-          "text": "Daily and weekly reset timers update live, alongside tokens consumed and your plan name."
+          "title": "Know when it resets",
+          "text": "Live countdowns to every 5-hour, weekly or monthly reset, plus a 24-hour chart of how fast your quota is going."
         },
         {
           "title": "Private by design",
-          "text": "Reuses your existing claude.ai session; usage data is fetched directly and never leaves your device."
+          "text": "Usage numbers come straight from each service and stay on your Mac. Optional crash reports and an anonymous launch count can be turned off in Settings."
         }
       ],
       "primaryCta": "View on the App Store",
@@ -949,8 +949,8 @@
       "detailLabel": "App Details",
       "backLabel": "Back to Apps",
       "availabilityTitle": "Available On",
-      "availabilityText": "Published as a Mac app on the App Store.",
-      "metaDescription": "AI Usage Menubar is Aralel’s Mac menu bar app for tracking Claude AI message quota and reset times live."
+      "availabilityText": "Published as a Mac app on the App Store, for macOS 14 Sonoma or later.",
+      "metaDescription": "AI Usage Menubar is Aralel’s Mac menu bar app that shows your Claude, ChatGPT, Grok and GitHub Copilot limits and reset times live."
     },
     "streakbox-gamify-daily-visit": {
       "name": "Streakbox – Gamify Daily Visit",

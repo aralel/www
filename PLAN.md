@@ -4,6 +4,10 @@ Running log of prompts given to Claude in this repo and what was done in respons
 
 ## 2026-12-08
 
+**Prompt:** "update ai-usage-menubar based on changes we did in claude-ai-toolbar"
+
+**Done:** `ai-usage-menubar` is this site's product page for the claude-ai-toolbar app. DE/EN copy rewritten for Claude, ChatGPT, Grok and GitHub Copilot from the app's new App Store copy (outdated claims removed, macOS 14 minimum, non-affiliation note). Screenshots replaced by the new App Store slides 1–4 (920×575 + WebP), share images regenerated, news item added. Build and `check-site.mjs` (source and `_site`) pass. Page checked at 1280px and at 375px (no overflow). Note: the store still serves 1.0.10 (Claude only) until the new version is approved. Logged under `[0.25.1]`.
+
 **Prompt:** "Discuss a project should be submitted using relay.codehospital.com"
 
 **Done:** both contact forms (services "Discuss a project" and homepage, one include) POST enquiries as JSON to `contact_relay_url` (`/callback/<site token>/contact`, same token-in-path contract as asudoku's support messages), falling back to the prefilled email app on any failure. Privacy policies section 2.2, README and `_config.yml` updated. Relay was returning 503 at the time, so not tested end to end; it needs CORS for www.aralel.com. Logged under `[0.25.0]`.
