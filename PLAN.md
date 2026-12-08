@@ -4,6 +4,10 @@ Running log of prompts given to Claude in this repo and what was done in respons
 
 ## 2026-12-08
 
+**Prompt:** "Discuss a project should be submitted using relay.codehospital.com"
+
+**Done:** both contact forms (services "Discuss a project" and homepage, one include) POST enquiries as JSON to `contact_relay_url` (`/callback/<site token>/contact`, same token-in-path contract as asudoku's support messages), falling back to the prefilled email app on any failure. Privacy policies section 2.2, README and `_config.yml` updated. Relay was returning 503 at the time, so not tested end to end; it needs CORS for www.aralel.com. Logged under `[0.25.0]`.
+
 **Prompt:** "strait of hormuz game is now published on android too https://play.google.com/store/apps/details?id=com.aralel.straitofhormuz"
 
 **Done:** `navigating-strait-of-hormuz` gets the `android` platform and the Google Play link in `_data/products.json`, the Play store name ("Strait Of Hormuz") in `store_listings.json`, DE/EN availability text and meta description naming Android, a news item, and regenerated share images (QR codes unchanged). Jekyll build and `check-site.mjs` (source and `_site`) pass (24 products, 112 pages); the Play link renders on both product pages and the Android page. Logged under `[0.24.1]`.

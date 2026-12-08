@@ -185,9 +185,12 @@ document.addEventListener('click', (event) => {
 });
 
 // Contact forms (_includes/contact_form.html)
-// With an endpoint configured the form is POSTed via fetch; otherwise the visitor's
-// mail app opens with a pre-filled message to the company address.
+// With our relay configured (contact_relay_url) the enquiry is POSTed there as JSON; with a
+// form endpoint it is POSTed as form data; otherwise, and whenever the relay fails, the
+// visitor's mail app opens with a pre-filled message to the company address.
 const MINIMUM_FILL_MILLISECONDS = 2500; // faster than this is almost certainly a bot
+const RELAY_REQUEST_TIMEOUT_MILLISECONDS = 15000;
+const RELAY_MAXIMUM_TEXT_LENGTH = 4000;
 
 function setFormStatus(statusElement, state, message) {
     if (!statusElement) {
@@ -195,6 +198,66 @@ function setFormStatus(statusElement, state, message) {
     }
     statusElement.dataset.state = state;
     statusElement.textContent = message;
+}
+
+function buildEnquirySubject(contactForm, formData) {
+    const baseSubject = formData.get('subject') || contactForm.dataset.defaultSubject;
+    const topic = formData.get('topic');
+    return topic ? `${baseSubject} – ${topic}` : baseSubject;
+}
+
+function openMailAppWithEnquiry(contactForm, formData, statusElement) {
+    const subject = buildEnquirySubject(contactForm, formData);
+    const body = `${formData.get('message')}\n\n— ${formData.get('name')} <${formData.get('email')}>`;
+    window.location.href = `mailto:${contactForm.dataset.mailto}`
+        + `?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setFormStatus(statusElement, 'info', contactForm.dataset.statusMailto);
+}
+
+// Sends the enquiry to relay.codehospital.com (our own service). `text` is the readable
+// notification; the single fields go along so the relay can store or forward them.
+async function sendEnquiryToRelay(contactForm, formData) {
+    const enquirySubject = buildEnquirySubject(contactForm, formData);
+    const enquiryTopic = formData.get('topic') || '';
+    const enquiryPageUrl = window.location.origin + window.location.pathname;
+    const notificationLines = [
+        `New enquiry via ${window.location.hostname}: ${enquirySubject}`,
+        `Name: ${formData.get('name')}`,
+        `Email: ${formData.get('email')}`,
+        enquiryTopic ? `Topic: ${enquiryTopic}` : null,
+        `Page: ${enquiryPageUrl}`,
+        '',
+        formData.get('message'),
+    ].filter((line) => line !== null);
+
+    const abortController = new AbortController();
+    const timeoutHandle = setTimeout(() => abortController.abort(), RELAY_REQUEST_TIMEOUT_MILLISECONDS);
+    try {
+        const response = await fetch(contactForm.dataset.relayUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+                text: notificationLines.join('\n').slice(0, RELAY_MAXIMUM_TEXT_LENGTH),
+                name: formData.get('name'),
+                email: formData.get('email'),
+                subject: enquirySubject,
+                topic: enquiryTopic,
+                message: formData.get('message'),
+                page: enquiryPageUrl,
+                locale: contactForm.dataset.locale || document.documentElement.lang,
+                form: contactForm.id,
+                source: 'aralel.com-contact-form',
+            }),
+            signal: abortController.signal,
+            credentials: 'omit',
+            referrerPolicy: 'strict-origin-when-cross-origin',
+        });
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
+    } finally {
+        clearTimeout(timeoutHandle);
+    }
 }
 
 function setupContactForm(contactForm) {
@@ -210,16 +273,38 @@ function setupContactForm(contactForm) {
 
         const formData = new FormData(contactForm);
         const looksLikeBot = formData.get('_gotcha') || Date.now() - formRenderedAt < MINIMUM_FILL_MILLISECONDS;
+        const relayUrl = contactForm.dataset.relayUrl;
         const endpoint = contactForm.dataset.endpoint;
 
+        if (relayUrl) {
+            if (looksLikeBot) {
+                // Pretend it worked so bots get no signal to adapt.
+                setFormStatus(statusElement, 'success', contactForm.dataset.statusSuccess);
+                contactForm.reset();
+                return;
+            }
+            if (submitButton) {
+                submitButton.disabled = true;
+            }
+            setFormStatus(statusElement, 'info', contactForm.dataset.statusSending);
+            try {
+                await sendEnquiryToRelay(contactForm, formData);
+                setFormStatus(statusElement, 'success', contactForm.dataset.statusSuccess);
+                contactForm.reset();
+            } catch (relayError) {
+                // Relay down, offline or CORS refused: hand the same enquiry to the mail app
+                // so it still reaches us. The form keeps its content in case that fails too.
+                openMailAppWithEnquiry(contactForm, formData, statusElement);
+            } finally {
+                if (submitButton) {
+                    submitButton.disabled = false;
+                }
+            }
+            return;
+        }
+
         if (!endpoint) {
-            const baseSubject = formData.get('subject') || contactForm.dataset.defaultSubject;
-            const topic = formData.get('topic');
-            const subject = topic ? `${baseSubject} – ${topic}` : baseSubject;
-            const body = `${formData.get('message')}\n\n— ${formData.get('name')} <${formData.get('email')}>`;
-            window.location.href = `mailto:${contactForm.dataset.mailto}`
-                + `?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-            setFormStatus(statusElement, 'info', contactForm.dataset.statusMailto);
+            openMailAppWithEnquiry(contactForm, formData, statusElement);
             return;
         }
 

@@ -15,6 +15,14 @@ baseurl: ""
 # submissions directly. Update section 2.2 of datenschutz.html / privacy-policy.html
 # to name that provider when you switch.
 # contact_form_endpoint: "https://formspree.io/f/xxxxxxx"
+#
+# Our own relay service (relay.codehospital.com). When set, script.js POSTs each
+# enquiry there as JSON ({"text": …, plus the single fields}); this takes precedence
+# over contact_form_endpoint. If the relay cannot be reached (or rejects the request)
+# the visitor's mail app opens with the same message, so no enquiry is lost. Without
+# JavaScript the form stays a mailto: form. The relay must allow CORS from
+# https://www.aralel.com (preflight for Content-Type: application/json).
+contact_relay_url: "https://relay.codehospital.com/callback/9ea2b8a1207998a817aa98146acb6b11/contact"
 
 # Privacy-friendly analytics (Plausible or a compatible self-hosted script such as
 # Umami's Plausible mode). Loaded by cookie-consent.js only after analytics consent.

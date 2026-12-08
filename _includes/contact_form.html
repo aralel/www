@@ -7,6 +7,9 @@
           so enquiries arrive pre-qualified; the choice is added to the mail subject).
 
   Delivery:
+  - `site.contact_relay_url` set (our own relay.codehospital.com): script.js POSTs the
+    enquiry there as JSON; if that fails it opens the visitor's mail app instead.
+    Without JS the form falls back to the mailto/endpoint action below.
   - `site.contact_form_endpoint` set (e.g. a Formspree URL): script.js POSTs the
     form there with fetch; without JS the browser POSTs it directly.
   - Not set: the form is a `mailto:` form. script.js opens the visitor's mail app
@@ -28,6 +31,10 @@
       data-status-success="{{ form_copy.success | escape }}"
       data-status-error="{{ form_copy.error | escape }}"
       data-status-mailto="{{ form_copy.mailtoOpened | escape }}"
+      {% if site.contact_relay_url %}
+      data-relay-url="{{ site.contact_relay_url }}"
+      data-locale="{{ include.locale }}"
+      {% endif %}
       {% if site.contact_form_endpoint %}
       data-endpoint="{{ site.contact_form_endpoint }}"
       action="{{ site.contact_form_endpoint }}" method="POST"
