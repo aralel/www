@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-09
+  product: abgin
+  de:
+    title: "Abgin ist jetzt im App Store"
+    text: "Unser ruhiges Spiegel-Puzzle ist jetzt für iPhone im App Store erhältlich: Ein Wisch bewegt eine Figur und ihr Spiegelbild, fünf Kapitel, ein tägliches Rätsel, keine Zeitlimits. Es ist weiterhin kostenlos bei Google Play."
+  en:
+    title: "Abgin is now on the App Store"
+    text: "Our calm mirror puzzle is now on the App Store for iPhone: one swipe moves a piece and its reflection, five chapters, a daily puzzle, no timers. It is still free on Google Play."
+
 - date: 2026-12-08
   product: ai-usage-menubar
   de:

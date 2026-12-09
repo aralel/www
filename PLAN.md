@@ -2,6 +2,12 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-09
+
+**Prompt:** "abgin is published at https://apps.apple.com/us/app/abgin/id6836425203"
+
+**Done:** `abgin` swaps its TestFlight link for the App Store link, DE/EN availability text and meta description updated, news item added. Build and `check-site.mjs` pass. Logged under `[0.25.2]`.
+
 ## 2026-12-08
 
 **Prompt:** "update ai-usage-menubar based on changes we did in claude-ai-toolbar"

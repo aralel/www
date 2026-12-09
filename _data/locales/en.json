@@ -1464,8 +1464,8 @@
       "detailLabel": "Game Details",
       "backLabel": "Back to Games",
       "availabilityTitle": "Available on",
-      "availabilityText": "Available for Android on Google Play. The iPhone beta is open on TestFlight, and the App Store release is coming soon. More at abgin.aralel.com.",
-      "metaDescription": "Abgin is Aralel's free, calm mirror puzzle game: one swipe moves a piece and its reflection on two boards. Five chapters and a daily puzzle, for Android and iPhone (beta)."
+      "availabilityText": "Available for iPhone on the App Store and for Android on Google Play. More at abgin.aralel.com.",
+      "metaDescription": "Abgin is Aralel's free, calm mirror puzzle game: one swipe moves a piece and its reflection on two boards. Five chapters and a daily puzzle, for iPhone and Android."
     }
   },
   "languagePrompt": {
