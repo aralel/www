@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-14
+  product: navigating-strait-of-hormuz
+  de:
+    title: "Strait of Hormuz jetzt im Samsung Galaxy Store"
+    text: "Unser Einhand-Roguelike durch die Straße von Hormus ist jetzt auch im Samsung Galaxy Store erhältlich. Weiterhin verfügbar bei Google Play und für iPhone und iPad im App Store."
+  en:
+    title: "Strait of Hormuz is now on the Samsung Galaxy Store"
+    text: "Our one-thumb naval survival roguelike is now also on the Samsung Galaxy Store. It is still available on Google Play and for iPhone and iPad on the App Store."
+
 - date: 2026-12-09
   product: abgin
   de:

@@ -2,6 +2,12 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-14
+
+**Prompt:** "strait of hormuz is now also published on samsung store https://galaxystore.samsung.com/detail/com.aralel.straitofhormuz"
+
+**Done:** `navigating-strait-of-hormuz` gets the `samsung` platform and the `samsungGalaxyStore` link in `_data/products.json` (same pattern as German Word Search), DE/EN availability text and meta description naming the Galaxy Store, a news item, and regenerated share images. Link answers 200. Jekyll build and `check-site.mjs` (source and `_site`) pass (24 products, 112 pages); the Galaxy Store link renders on both product pages and on the Samsung page. Logged under `[0.25.3]`.
+
 ## 2026-12-09
 
 **Prompt:** "abgin is published at https://apps.apple.com/us/app/abgin/id6836425203"
