@@ -1290,8 +1290,8 @@
       "detailLabel": "App Details",
       "backLabel": "Back to Apps",
       "availabilityTitle": "Available On",
-      "availabilityText": "Available for iPad on the App Store, for Android on Google Play, and on the web.",
-      "metaDescription": "Voice-following Teleprompter is Aralel's teleprompter for iPad and Android — for speeches, sermons, Quran and Bible recitation, lessons and songs — with large type and text that follows your voice."
+      "availabilityText": "Available for iPad on the App Store, for Android on Google Play and the Samsung Galaxy Store, and on the web.",
+      "metaDescription": "Voice-following Teleprompter is Aralel's teleprompter for iPad, Android and Samsung Galaxy devices — for speeches, sermons, Quran and Bible recitation, lessons and songs — with large type and text that follows your voice."
     },
     "llm-on-demand": {
       "name": "LLM On Demand",
@@ -1406,7 +1406,7 @@
       "detailLabel": "App Details",
       "backLabel": "Back to Apps",
       "availabilityTitle": "Available On",
-      "availabilityText": "Available for Android on Google Play. The iOS beta is open on TestFlight.",
+      "availabilityText": "Available for iPhone on the App Store and for Android on Google Play and the Samsung Galaxy Store.",
       "metaDescription": "Open Eyes is Aralel's photo app that fixes blinks and missed smiles by combining your own shots of the same moment — on-device, no upload, no AI-generated pixels."
     },
     "adenal": {

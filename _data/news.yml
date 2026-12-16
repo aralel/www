@@ -2,6 +2,24 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-16
+  product: open-eyes
+  de:
+    title: "Open Eyes jetzt im Samsung Galaxy Store"
+    text: "Unsere Foto-App, die Blinzeln und verpasste Lächeln mit Ihren eigenen Aufnahmen korrigiert, ist jetzt auch im Samsung Galaxy Store erhältlich. Weiterhin verfügbar bei Google Play und für das iPhone im App Store."
+  en:
+    title: "Open Eyes is now on the Samsung Galaxy Store"
+    text: "Our photo app that fixes blinks and missed smiles from your own shots is now also on the Samsung Galaxy Store. It is still available on Google Play and for iPhone on the App Store."
+
+- date: 2026-12-16
+  product: voice-following-teleprompter
+  de:
+    title: "Teleprompter jetzt im Samsung Galaxy Store"
+    text: "Der Teleprompter, der Ihrer Stimme folgt, ist jetzt auch im Samsung Galaxy Store erhältlich. Weiterhin verfügbar bei Google Play, für das iPad im App Store und im Web unter teleprompter.aralel.com."
+  en:
+    title: "Teleprompter is now on the Samsung Galaxy Store"
+    text: "The teleprompter that follows your voice is now also on the Samsung Galaxy Store. It is still available on Google Play, for iPad on the App Store and on the web at teleprompter.aralel.com."
+
 - date: 2026-12-14
   product: navigating-strait-of-hormuz
   de:

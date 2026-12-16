@@ -2,6 +2,12 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-16
+
+**Prompt:** "Open Eyes is published in samsung store https://apps.samsung.com/appquery/appDetail.as?appId=com.aralel.openeyes teleprompter is also in samsung store now https://apps.samsung.com/appquery/appDetail.as?appId=com.aralel.teleprompter"
+
+**Done:** `open-eyes` and `voice-following-teleprompter` get the `samsung` platform and the `samsungGalaxyStore` link in `_data/products.json` (same pattern as Strait of Hormuz). DE/EN availability text names the Galaxy Store (Open Eyes' outdated TestFlight line is replaced by the App Store), the teleprompter meta description is updated, there is a news item for each, and the share images are regenerated. Both links answer 200. Jekyll build and `check-site.mjs` (source and `_site`) pass (24 products, 112 pages); the links render on the product pages and the Samsung page. Logged under `[0.25.4]`.
+
 ## 2026-12-14
 
 **Prompt:** "strait of hormuz is now also published on samsung store https://galaxystore.samsung.com/detail/com.aralel.straitofhormuz"
