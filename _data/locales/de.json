@@ -1466,6 +1466,35 @@
       "availabilityTitle": "Verfügbar auf",
       "availabilityText": "Verfügbar für iPhone im App Store und für Android bei Google Play. Mehr unter abgin.aralel.com.",
       "metaDescription": "Abgin ist Aralels kostenloses, ruhiges Spiegel-Puzzle: Ein Wisch bewegt eine Figur und ihr Spiegelbild auf zwei Feldern. Fünf Kapitel und ein Tagesrätsel, für iPhone und Android."
+    },
+    "abadana": {
+      "name": "Abadana",
+      "category": "Puzzle",
+      "shortSummary": "Ein Schachrätsel ohne Gegner und ohne Uhr: Jeder Zug schlägt eine Figur, und jedes Feld, das Sie verlassen, wird ausgegraben.",
+      "heroTitle": "Jeder Zug schlägt",
+      "heroText": "Abadana ist ein Schachrätsel ohne Gegner und ohne Uhr. Springer, Läufer, Türme, Damen, Könige und Bauern ziehen wie im Schach, dürfen aber nur ziehen, indem sie eine andere Figur schlagen. Lassen Sie eine Figur stehen, um das Brett zu lösen, und sehen Sie, was unter jedem verlassenen Feld zum Vorschein kommt.",
+      "description": "Unter jeder Figur liegt eine Schicht. Die meisten bergen nur Erde und eine Zeile aus dem Notizbuch des Ausgräbers; manche verwandeln Ihre Figur, vergraben eine neue oder lassen den Boden einbrechen. 45 Bretter in neun Kapiteln bergen 45 Objekte des Oxus-Schatzes, der besten erhaltenen Metallarbeiten der Achämeniden, und führen vom letzten König zum ersten. Jedes Kapitel bringt eine neue Idee: Verwandlungen, vergrabene Figuren, einbrechender Boden, Sondierungsmarken, unterirdische Gänge, Bauern, Felsgrund und gestapelte Schichten. Neustart ist sofort und kostenlos, alles Aufgedeckte bleibt aufgedeckt, und ein kurzes Video zeigt den besten nächsten Zug, wenn Sie nicht weiterkommen. Kein Konto, keine Käufe, keine Uhr. Kostenlos, mit Werbung, auf Englisch.",
+      "highlights": [
+        {
+          "title": "Jeder Zug schlägt",
+          "text": "Die Figuren ziehen wie im Schach, aber nur, indem sie eine andere Figur schlagen. Lassen Sie eine stehen, um das Brett zu lösen."
+        },
+        {
+          "title": "Jedes verlassene Feld wird ausgegraben",
+          "text": "Jedes Feld birgt eine Schicht, die Ihre Figur verwandeln, eine neue vergraben oder den Boden einbrechen lassen kann, und ein Feldnotizbuch füllt sich beim Graben."
+        },
+        {
+          "title": "45 Bretter, neun Kapitel",
+          "text": "Bergen Sie den Oxus-Schatz Objekt für Objekt, mit sofortigem Neustart, Zug zurück und einem Tipp, wenn Sie ihn brauchen."
+        }
+      ],
+      "availabilityText": "Kostenlos für Android bei Google Play. Für iPhone und iPad ist die Beta bei TestFlight offen. Mehr auf abadana.aralel.com.",
+      "metaDescription": "Abadana ist Aralels Schachrätsel für Android, iPhone und iPad: kein Gegner, keine Uhr, jeder Zug schlägt und jedes verlassene Feld wird ausgegraben. 45 Bretter bergen den Oxus-Schatz.",
+      "privacyLabel": "Datenschutz",
+      "detailLabel": "Spiel-Details",
+      "backLabel": "Zur Spiele-Übersicht",
+      "availabilityTitle": "Verfügbar auf",
+      "primaryCta": "Bei Google Play laden"
     }
   },
   "languagePrompt": {

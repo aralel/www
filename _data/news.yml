@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-20
+  product: abadana
+  de:
+    title: "Neues Spiel: Abadana"
+    text: "Abadana ist ein Schachrätsel ohne Gegner und ohne Uhr: Jeder Zug schlägt eine Figur, jedes verlassene Feld wird ausgegraben, und 45 Bretter bergen den Oxus-Schatz. Kostenlos bei Google Play, die Beta für iPhone und iPad ist bei TestFlight offen."
+  en:
+    title: "New game: Abadana"
+    text: "Abadana is a chess puzzle with no opponent and no clock: every move is a capture, every square you leave is dug open, and 45 boards recover the Oxus Treasure. Free on Google Play, and the iPhone and iPad beta is open on TestFlight."
+
 - date: 2026-12-16
   product: open-eyes
   de:

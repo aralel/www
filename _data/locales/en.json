@@ -1466,6 +1466,35 @@
       "availabilityTitle": "Available on",
       "availabilityText": "Available for iPhone on the App Store and for Android on Google Play. More at abgin.aralel.com.",
       "metaDescription": "Abgin is Aralel's free, calm mirror puzzle game: one swipe moves a piece and its reflection on two boards. Five chapters and a daily puzzle, for iPhone and Android."
+    },
+    "abadana": {
+      "name": "Abadana",
+      "category": "Puzzle",
+      "shortSummary": "A chess puzzle with no opponent and no clock: every move is a capture, and every square you leave is dug open.",
+      "heroTitle": "Every move is a capture",
+      "heroText": "Abadana is a chess puzzle with no opponent and no clock. Knights, bishops, rooks, queens, kings and pawns move as in chess, but only by taking another piece. Leave one piece standing to solve the board, and see what the ground beneath each square you leave behind turns up.",
+      "description": "Under every piece lies a stratum. Most hold only earth and a line from an excavator's notebook; some change your piece, bury a new one or collapse the ground. Forty-five boards in nine chapters recover forty-five objects of the Oxus Treasure, the finest Achaemenid Persian metalwork to survive, digging down from the last king to the first. Each chapter brings one new idea: transformations, buried pieces, collapsing ground, survey tokens, underground passages, pawns, bedrock and stacked strata. Restarting is instant and free, everything you uncovered stays uncovered, and a short ad plays the best next move when you are stuck. No account, no purchases, no clock. Free, with ads, in English.",
+      "highlights": [
+        {
+          "title": "Every move is a capture",
+          "text": "The pieces move as in chess, but only by taking another piece. Leave one standing to solve the board."
+        },
+        {
+          "title": "Every square you leave is dug",
+          "text": "Each square hides a stratum that can change your piece, bury a new one or collapse the ground, and a field notebook fills as you dig."
+        },
+        {
+          "title": "Forty-five boards, nine chapters",
+          "text": "Recover the Oxus Treasure one object at a time, with instant restart, undo and a hint when you need one."
+        }
+      ],
+      "availabilityText": "Free on Android on Google Play. For iPhone and iPad, the beta is open on TestFlight. More at abadana.aralel.com.",
+      "metaDescription": "Abadana is Aralel's chess puzzle for Android, iPhone and iPad: no opponent, no clock, every move is a capture and every square you leave is dug open. 45 boards recover the Oxus Treasure.",
+      "privacyLabel": "Privacy Policy",
+      "detailLabel": "Game Details",
+      "backLabel": "Back to games",
+      "availabilityTitle": "Available on",
+      "primaryCta": "Get it on Google Play"
     }
   },
   "languagePrompt": {

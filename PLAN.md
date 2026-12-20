@@ -2,6 +2,12 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-20
+
+**Prompt:** "new game has been published by us https://abadana.aralel.com/"
+
+**Done:** Added `abadana` as a game: scaffolded with `scripts/new-product.mjs`, filled `_data/products.json` (Google Play and TestFlight links, both answer 200; platforms iPhone, iPad, Android, website; privacy links to the game's own EN/DE pages), wrote EN/DE copy from the game's site, cached the icon from its `icon-512.png`, regenerated WebP, QR codes and share images, and added a news item. Jekyll build and `check-site.mjs` (source and `_site`) pass (25 products, 114 pages). Logged under `[0.26.0]`. The game's site also has a Persian version; this site ships only DE/EN, so it is not used. When the iPhone/iPad build reaches the App Store, replace `stores.testFlight` with `stores.appStore`.
+
 ## 2026-12-16
 
 **Prompt:** "Open Eyes is published in samsung store https://apps.samsung.com/appquery/appDetail.as?appId=com.aralel.openeyes teleprompter is also in samsung store now https://apps.samsung.com/appquery/appDetail.as?appId=com.aralel.teleprompter"

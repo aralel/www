@@ -483,6 +483,26 @@
         "de": "https://abgin.aralel.com/privacy.html",
         "en": "https://abgin.aralel.com/privacy.html"
       }
+    },
+    {
+      "slug": "abadana",
+      "type": "game",
+      "hidden": false,
+      "front_page": true,
+      "platforms": ["iphone", "ipad", "android", "website"],
+      "accent": "#b8863b",
+      "accentStrong": "#2a1d12",
+      "iconUrl": "/images/products/abadana.png",
+      "iconSourceUrl": "https://abadana.aralel.com/assets/icon-512.png",
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.abadana",
+        "testFlight": "https://testflight.apple.com/join/9X3baVMU"
+      },
+      "websiteUrl": "https://abadana.aralel.com",
+      "privacyUrl": {
+        "de": "https://abadana.aralel.com/de/privacy.html",
+        "en": "https://abadana.aralel.com/privacy.html"
+      }
     }
   ]
 }
