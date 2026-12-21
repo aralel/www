@@ -1290,8 +1290,8 @@
       "detailLabel": "App Details",
       "backLabel": "Back to Apps",
       "availabilityTitle": "Available On",
-      "availabilityText": "Available for iPad on the App Store, for Android on Google Play and the Samsung Galaxy Store, and on the web.",
-      "metaDescription": "Voice-following Teleprompter is Aralel's teleprompter for iPad, Android and Samsung Galaxy devices — for speeches, sermons, Quran and Bible recitation, lessons and songs — with large type and text that follows your voice."
+      "availabilityText": "Available for iPad on the App Store, for Android on Google Play, the Samsung Galaxy Store and the Amazon Appstore, and on the web.",
+      "metaDescription": "Voice-following Teleprompter is Aralel's teleprompter for iPad, Android, Samsung Galaxy and Amazon Fire devices — for speeches, sermons, Quran and Bible recitation, lessons and songs — with large type and text that follows your voice."
     },
     "llm-on-demand": {
       "name": "LLM On Demand",
@@ -1498,7 +1498,7 @@
     }
   },
   "languagePrompt": {
-    "hint": "You can switch at any time with DE / EN at the top of the page."
+    "hint": "You can switch at any time with the flags at the top of the page."
   },
   "collectionsHub": {
     "kicker": "Browse by theme",

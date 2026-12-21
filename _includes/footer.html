@@ -49,18 +49,20 @@
       </ul>
     </div>
 
-    <div class="footer-section">
-      <ul>
+    <div class="footer-section footer-legal">
+      <ul class="footer-legal-links">
         <li><a href="{{ privacy_url | relative_url }}">{{ t.footer.privacy }}</a></li>
         <li><a href="{{ impressum_url | relative_url }}">{{ t.footer.impressum }}</a></li>
         <li><a href="{{ accessibility_url | relative_url }}">{{ t.footer.accessibility }}</a></li>
-        <li><a href="{{ '/' | relative_url }}">🇩🇪 Deutsch</a></li>
-        <li><a href="{{ '/en.html' | relative_url }}">🇬🇧 English</a></li>
+      </ul>
+      <ul class="footer-language-links">
+        <li><a href="{{ '/' | relative_url }}" hreflang="de" lang="de"{% if locale_code == "de" %} aria-current="true"{% endif %}>🇩🇪 Deutsch</a></li>
+        <li><a href="{{ '/en.html' | relative_url }}" hreflang="en" lang="en"{% if locale_code == "en" %} aria-current="true"{% endif %}>🇬🇧 English</a></li>
       </ul>
     </div>
   </div>
 
   <div class="footer-bottom">
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.data.company.legal_name }}. {% if locale_code == "de" %}Alle Rechte vorbehalten.{% else %}All rights reserved.{% endif %} | <a href="#" id="invalidate-cache">{{ t.footer.cache }}</a> | <a href="#" class="cookie-settings-link">{{ t.footer.cookieSettings }}</a></p>
+    <p><span class="footer-copyright">&copy; {{ site.time | date: "%Y" }} {{ site.data.company.legal_name }}. {% if locale_code == "de" %}Alle Rechte vorbehalten.{% else %}All rights reserved.{% endif %}</span> <span class="footer-bottom-separator" aria-hidden="true">|</span> <span class="footer-bottom-links"><a href="#" id="invalidate-cache">{{ t.footer.cache }}</a> <span class="footer-bottom-separator" aria-hidden="true">|</span> <a href="#" class="cookie-settings-link">{{ t.footer.cookieSettings }}</a></span></p>
   </div>
 </footer>

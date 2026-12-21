@@ -2,6 +2,20 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-21
+
+**Prompt:** "teleprompter app is now also published on amazon https://www.amazon.com/gp/product/B0HV6KDYP6"
+
+**Done:** `voice-following-teleprompter` gets the `amazon` platform and the `amazonAppstore` link (stored as the `/dp/B0HV6KDYP6` form, like the other Amazon links) in `_data/products.json`, DE/EN availability text and meta description naming the Amazon Appstore, a news item, and regenerated share images. Logged under `[0.26.1]`.
+
+**Prompt:** "audit the header and the footer" (against the CLAUDE.md rule: unicode flags instead of language names)
+
+**Done:** Footer and desktop header already use flags. The mobile header toggle showed "DE"/"EN", so it now shows 🇩🇪/🇬🇧 (`_includes/header.html`, `styles.css`). The first-visit language sheet still shows names plus codes; not in scope. Logged under `[0.26.2]`.
+
+**Prompt:** "redo the footer-sections in mobile"
+
+**Done:** Mobile footer restructured (`_includes/footer.html`, mobile block in `styles.css`): legal links as a text row, language links as two flag buttons, copyright and utility links on separate lines. Fixed centring of link labels (an `animations.css` rule forced `inline-block`). Desktop footer unchanged apart from spacing between the two lists. Language sheet hint text updated to say flags. Checked at 375px (EN and DE, no horizontal overflow) and 1280px; `check-site.mjs` passes. Logged under `[0.26.3]`.
+
 ## 2026-12-20
 
 **Prompt:** "new game has been published by us https://abadana.aralel.com/"

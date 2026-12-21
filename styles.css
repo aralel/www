@@ -1196,6 +1196,12 @@ picture {
     color: var(--text);
 }
 
+/* Legal links and language links are two lists in one column. */
+.footer-legal {
+    display: grid;
+    gap: 0.55rem;
+}
+
 .footer-bottom {
     width: min(calc(100% - 2rem), var(--content-width));
     margin: 0.9rem auto 0;
@@ -2679,9 +2685,12 @@ picture {
         min-height: 2.5rem;
         border-radius: 999px;
         color: var(--text-muted);
-        font-size: 0.8rem;
-        font-weight: 800;
-        letter-spacing: 0.04em;
+        font-size: 1.25rem;
+        line-height: 1;
+    }
+
+    .lang-toggle a:not([aria-current]) {
+        opacity: 0.55;
     }
 
     .lang-toggle a[aria-current] {
@@ -3315,34 +3324,78 @@ picture {
         gap: 0;
     }
 
-    .footer-section li a {
+    /* html prefix: animations.css forces inline-block on footer links, which breaks the centring. */
+    html .site-footer .footer-section li a {
         display: flex;
         align-items: center;
         min-height: 2.5rem;
+        transform: none;
     }
 
-    .footer-section:last-child ul {
+    /* Legal links: plain text row; languages: two equal flag buttons underneath. */
+    .footer-legal {
+        display: grid;
+        gap: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+    }
+
+    .footer-section .footer-legal-links {
         display: flex;
         flex-wrap: wrap;
+        gap: 0 1.25rem;
+    }
+
+    html .site-footer .footer-legal-links li a {
+        font-size: 0.9rem;
+    }
+
+    .footer-section .footer-language-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0.5rem;
     }
 
-    .footer-section:last-child li a {
-        padding-inline: 0.85rem;
+    html .site-footer .footer-language-links li a {
+        justify-content: center;
+        gap: 0.4rem;
         border: 1px solid var(--border);
         border-radius: 999px;
         background: var(--surface);
-        font-size: 0.875rem;
+        font-size: 0.9rem;
+    }
+
+    html .site-footer .footer-language-links li a[aria-current] {
+        border-color: var(--brand);
+        color: var(--text);
+        font-weight: 700;
     }
 
     .footer-bottom {
-        margin-top: 1.25rem;
-        padding-top: 0.5rem;
+        margin-top: 1rem;
+        padding-top: 0.75rem;
         font-size: 0.8rem;
     }
 
     .footer-bottom p {
         margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 1rem;
+    }
+
+    .footer-copyright {
+        flex: 1 0 100%;
+    }
+
+    .footer-bottom-separator {
+        display: none;
+    }
+
+    .footer-bottom-links {
+        display: flex;
+        gap: 1.25rem;
     }
 
     .footer-bottom a {

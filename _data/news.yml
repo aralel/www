@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-21
+  product: voice-following-teleprompter
+  de:
+    title: "Voice-following Teleprompter jetzt im Amazon Appstore"
+    text: "Unser Teleprompter, dessen Text Ihrer Stimme folgt, ist jetzt auch im Amazon Appstore erhältlich. Weiterhin verfügbar für das iPad im App Store und für Android bei Google Play und im Samsung Galaxy Store."
+  en:
+    title: "Voice-following Teleprompter is now on the Amazon Appstore"
+    text: "Our teleprompter whose text follows your voice is now also on the Amazon Appstore. It is still available for iPad on the App Store and for Android on Google Play and the Samsung Galaxy Store."
+
 - date: 2026-12-20
   product: abadana
   de:

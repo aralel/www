@@ -340,9 +340,9 @@
       "type": "app",
       "schemaCategory": "UtilitiesApplication",
       "hidden": false,
-      "front_page": false,
+      "front_page": true,
       "collections": ["private"],
-      "platforms": ["ipad", "android", "samsung", "website"],
+      "platforms": ["ipad", "android", "amazon", "samsung", "website"],
       "accent": "#2a9d8f",
       "accentStrong": "#1b2541",
       "iconUrl": "/images/products/hands-free-teleprompter.jpg",
@@ -354,6 +354,7 @@
       "stores": {
         "appStore": "https://apps.apple.com/us/app/hands-free-teleprompter/id6819140434",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.teleprompter",
+        "amazonAppstore": "https://www.amazon.com/dp/B0HV6KDYP6",
         "samsungGalaxyStore": "https://apps.samsung.com/appquery/appDetail.as?appId=com.aralel.teleprompter"
       },
       "websiteUrl": "https://teleprompter.aralel.com"
@@ -488,7 +489,7 @@
       "slug": "abadana",
       "type": "game",
       "hidden": false,
-      "front_page": true,
+      "front_page": false,
       "platforms": ["iphone", "ipad", "android", "website"],
       "accent": "#b8863b",
       "accentStrong": "#2a1d12",
