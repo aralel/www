@@ -92,7 +92,7 @@ Each product entry contains:
 - `hidden`
 - `iconUrl`
 - `stores`
-- optional `websiteUrl`
+- optional `websiteUrl` (one URL, or `{ "de": …, "en": … }` when the product site has per-language pages)
 - optional `privacyUrl`
 
 Shared translated copy lives in [`_data/locales/de.json`](_data/locales/de.json) and [`_data/locales/en.json`](_data/locales/en.json).

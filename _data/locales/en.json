@@ -1495,6 +1495,35 @@
       "backLabel": "Back to games",
       "availabilityTitle": "Available on",
       "primaryCta": "Get it on Google Play"
+    },
+    "bon-chore-no": {
+      "name": "Bon-Chore-No",
+      "category": "Lifestyle",
+      "shortSummary": "Share chores and shopping lists with your partner, family or roommates: fair turns, points for rewards you choose together, one shared shopping list. Free, no ads.",
+      "heroTitle": "Running a household, easier for everyone",
+      "heroText": "Bon-Chore-No keeps track of who does what, so nobody has to be the one who reminds everyone. Chores rotate fairly between the people who can do them, every chore earns points for rewards your household agreed on, and one shopping list is shared by all.",
+      "description": "Create your household in two minutes: pick couple, family or shared flat, accept the suggested chores and invite the others with a link or QR code. Chores rotate between the people who can do them; if someone is away, their turn passes on and they don't have to catch up, and \"Why me?\" explains whose turn it is. One screen shows what's yours today, what anyone can do and what the others are doing, and late chores say \"since yesterday\", never \"OVERDUE!\". Points buy rewards you chose together, such as breakfast in bed or choosing the film, with no rankings and no expiry. Shared credit and undo keep records forgiving. Several shopping lists with quick add and categories, a food plan to vote on dinner, private chores, routines, and a child mode on a parent's phone with larger text, pictures and optional parent approval. Works offline and syncs later. No account until you invite someone, then sign in with Apple, Google or a one-time email code. No location, contacts, advertising ID or trackers. Free, no ads, in English and German.",
+      "highlights": [
+        {
+          "title": "Fair turns, worked out for you",
+          "text": "Chores rotate between the people who can do them. Whoever is away is skipped and has nothing to catch up on."
+        },
+        {
+          "title": "Rewards you chose together",
+          "text": "Every chore earns points to spend on rewards your household agreed on. No rankings, and points never expire."
+        },
+        {
+          "title": "One shopping list for everyone",
+          "text": "Quick add, items sorted by category, a hint when something is already on the list, and a food plan to vote on dinner."
+        }
+      ],
+      "privacyLabel": "Privacy Policy",
+      "detailLabel": "App Details",
+      "backLabel": "Back to apps",
+      "availabilityTitle": "Available on",
+      "availabilityText": "Free for Android on Google Play. More at bonchoreno.aralel.com.",
+      "primaryCta": "Get it on Google Play",
+      "metaDescription": "Bon-Chore-No is Aralel's free household app for couples, families and roommates: fair chore turns, points for rewards you choose together and one shared shopping list. Works offline, no ads. For Android."
     }
   },
   "languagePrompt": {

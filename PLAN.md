@@ -2,6 +2,24 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-23
+
+**Prompt:** "do it" (switch the slug to hyphens: `bon-chore-no`)
+
+**Done:** Slug `bon-chore-no` everywhere (products.json, locale keys, news item, page stubs `apps/bon-chore-no(_en).html`, icon, share images, QR codes; `bon_chore_no` files removed). Schema slug pattern reverted to hyphens only. Build and both `check-site.mjs` runs pass. Logged under `[0.27.3]`.
+
+**Prompt:** "call the app Bon-Chore-No and slug would be bon_chore_no"
+
+**Done:** Display name "Bon-Chore-No" in DE/EN copy and the news item; slug `bon_chore_no` in `_data/products.json`, page stubs `apps/bon_chore_no(_en).html`, icon `images/products/bon_chore_no.png/.webp`; share images and QR codes regenerated under the new slug (old `bonchoreno` files removed). Schema slug pattern widened to allow `_`. Store and website URLs keep `bonchoreno` (they are the real addresses). Build and both `check-site.mjs` runs pass. Logged under `[0.27.2]`. The page URL moved from `/apps/bonchoreno.html` to `/apps/bon_chore_no.html` before it was ever deployed.
+
+**Prompt:** "use bonchoreno.aralel.com/de for germans"
+
+**Done:** `websiteUrl` accepts a per-locale `{ "de", "en" }` object (schema, `check-site.mjs` requires both locales, `_layouts/product.html` and `_includes/catalog_card.html` pick the page's locale, a plain string still works). BonChoreNo's German pages (product page, apps, home, Android) now link to `/de/`, English ones to `/en/`. Build and both `check-site.mjs` runs pass. Logged under `[0.27.1]`.
+
+**Prompt:** "we have a new app published https://play.google.com/store/apps/details?id=com.aralel.bonchoreno details are visible on https://bonchoreno.aralel.com/en"
+
+**Done:** Added `bonchoreno` as an app: scaffolded with `scripts/new-product.mjs`, filled `_data/products.json` (Google Play link answers 200; platforms Android and website; `websiteUrl` points at `/en/` because the site root is Persian; privacy links to the app's own EN/DE pages; accent from the app site's colours), wrote EN/DE copy from the Play listing and the app site, cached the icon from Google Play, regenerated WebP, QR codes and share images, and added a news item. Jekyll build and `check-site.mjs` (source and `_site`) pass (26 products, 116 pages); page checked at 1280px and 375px. Logged under `[0.27.0]`. When the iPhone version reaches the App Store (the app site says "Coming to App Store"), add `iphone` and `stores.appStore`. Note: `build-og-images.mjs` needs `NODE_PATH=$HOME/node_modules` on this machine to find playwright-core, and Jekyll needs asdf Ruby 3.3.14.
+
 ## 2026-12-21
 
 **Prompt:** "teleprompter app is now also published on amazon https://www.amazon.com/gp/product/B0HV6KDYP6"

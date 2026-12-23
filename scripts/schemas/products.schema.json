@@ -46,7 +46,18 @@
               "shopifyAppStore": { "type": "string", "pattern": "^https://apps\\.shopify\\.com/" }
             }
           },
-          "websiteUrl": { "type": "string", "format": "uri" },
+          "websiteUrl": {
+            "description": "One URL, or one per locale when the product's site has language-specific pages",
+            "oneOf": [
+              { "type": "string", "format": "uri" },
+              {
+                "type": "object",
+                "required": ["de", "en"],
+                "additionalProperties": false,
+                "properties": { "de": { "type": "string", "format": "uri" }, "en": { "type": "string", "format": "uri" } }
+              }
+            ]
+          },
           "privacyUrl": {
             "type": "object",
             "required": ["de", "en"],

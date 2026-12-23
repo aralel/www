@@ -6,7 +6,7 @@
       "slug": "arena-sudoku",
       "type": "game",
       "hidden": false,
-      "front_page": false,
+      "front_page": true,
       "collections": ["together"],
       "platforms": ["iphone", "android", "website"],
       "accent": "#14b8a6",
@@ -257,7 +257,7 @@
       "slug": "navigating-strait-of-hormuz",
       "type": "game",
       "hidden": false,
-      "front_page": false,
+      "front_page": true,
       "platforms": ["iphone", "android", "samsung"],
       "accent": "#22c55e",
       "accentStrong": "#14532d",
@@ -300,7 +300,7 @@
       "type": "app",
       "schemaCategory": "TravelApplication",
       "hidden": false,
-      "front_page": true,
+      "front_page": false,
       "collections": ["travel"],
       "platforms": ["iphone", "android", "website"],
       "accent": "#1a9bc4",
@@ -503,6 +503,29 @@
       "privacyUrl": {
         "de": "https://abadana.aralel.com/de/privacy.html",
         "en": "https://abadana.aralel.com/privacy.html"
+      }
+    },
+    {
+      "slug": "bon-chore-no",
+      "type": "app",
+      "schemaCategory": "LifestyleApplication",
+      "hidden": false,
+      "front_page": true,
+      "platforms": ["android", "website"],
+      "accent": "#b03a6b",
+      "accentStrong": "#3a0f24",
+      "iconUrl": "/images/products/bon-chore-no.png",
+      "iconSourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbOEzdPXKb5HJ2bozi3XeteROKnW36Wq8Yui6W6uN8fcIRkf8jJqf2e3U0uotp8XhqcEVz5OuomHwnpIlpiBo9cpQuc5Uo",
+      "stores": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.bonchoreno"
+      },
+      "websiteUrl": {
+        "de": "https://bonchoreno.aralel.com/de/",
+        "en": "https://bonchoreno.aralel.com/en/"
+      },
+      "privacyUrl": {
+        "de": "https://bonchoreno.aralel.com/de/privacy/",
+        "en": "https://bonchoreno.aralel.com/en/privacy/"
       }
     }
   ]

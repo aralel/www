@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-23
+  product: bon-chore-no
+  de:
+    title: "Neue App: Bon-Chore-No"
+    text: "Bon-Chore-No teilt Haushalt und Einkauf mit Partner, Familie oder WG: Aufgaben wechseln fair reihum, Punkte werden gegen gemeinsam gewählte Belohnungen eingelöst, und alle teilen eine Einkaufsliste. Kostenlos und ohne Werbung bei Google Play."
+  en:
+    title: "New app: Bon-Chore-No"
+    text: "Bon-Chore-No shares chores and shopping with your partner, family or roommates: chores rotate fairly, points buy rewards you choose together, and everyone shares one shopping list. Free and ad-free on Google Play."
+
 - date: 2026-12-21
   product: voice-following-teleprompter
   de:

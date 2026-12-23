@@ -143,6 +143,12 @@ function checkProducts(products, locales, collectionKeys) {
             fail("webp", `${label}: no WebP for ${product.iconUrl}; run scripts/build-webp.mjs`);
         }
 
+        if (product.websiteUrl && typeof product.websiteUrl === "object") {
+            for (const localeCode of Object.keys(locales)) {
+                if (!product.websiteUrl[localeCode]) fail("products", `${label}: websiteUrl has no "${localeCode}" entry`);
+            }
+        }
+
         if (product.privacyUrl) {
             for (const localeCode of Object.keys(locales)) {
                 if (!product.privacyUrl[localeCode]) fail("products", `${label}: privacyUrl has no "${localeCode}" entry`);

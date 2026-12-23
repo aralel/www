@@ -1495,6 +1495,35 @@
       "backLabel": "Zur Spiele-Übersicht",
       "availabilityTitle": "Verfügbar auf",
       "primaryCta": "Bei Google Play laden"
+    },
+    "bon-chore-no": {
+      "name": "Bon-Chore-No",
+      "category": "Lifestyle",
+      "shortSummary": "Haushalt und Einkauf mit Partner, Familie oder WG teilen: faire Reihenfolge, Punkte für gemeinsam gewählte Belohnungen, eine gemeinsame Einkaufsliste. Kostenlos, ohne Werbung.",
+      "heroTitle": "Den Haushalt für alle leichter machen",
+      "heroText": "Bon-Chore-No merkt sich, wer was macht. Niemand muss mehr die Person sein, die alle erinnert. Aufgaben wechseln fair zwischen allen, die sie machen können, jede Aufgabe bringt Punkte für Belohnungen, auf die sich der Haushalt geeinigt hat, und alle teilen eine Einkaufsliste.",
+      "description": "In zwei Minuten startklar: Paar, Familie oder WG wählen, die vorgeschlagenen Aufgaben übernehmen und die anderen per Link oder QR-Code einladen. Aufgaben wechseln zwischen den Personen, die sie machen können; wer weg ist, wird übersprungen und muss nichts nachholen, und „Warum ich?“ erklärt, wer dran ist. Ein Bildschirm zeigt, was heute Ihres ist, was jeder machen kann und was die anderen tun, und Verspätetes heißt „seit gestern“, nie „ÜBERFÄLLIG!“. Punkte werden gegen gemeinsam gewählte Belohnungen eingelöst, etwa Frühstück im Bett oder den Film aussuchen, ohne Ranglisten und ohne Verfall. Geteilte Punkte und Rückgängig machen die Einträge verzeihend. Dazu mehrere Einkaufslisten mit Schnelleingabe und Kategorien, ein Essensplan zum Abstimmen, private Aufgaben, Routinen und ein Kindermodus auf dem Handy der Eltern mit größerer Schrift, Bildern und optionaler Freigabe durch die Eltern. Funktioniert offline und synchronisiert später. Ein Konto braucht es erst beim Einladen, dann mit Apple, Google oder einem Einmal-Code per E-Mail. Kein Standort, keine Kontakte, keine Werbe-ID, keine Tracker. Kostenlos, ohne Werbung, auf Deutsch und Englisch.",
+      "highlights": [
+        {
+          "title": "Reihum, ohne Diskussion",
+          "text": "Aufgaben wechseln zwischen den Personen, die sie machen können. Wer weg ist, wird übersprungen und muss nichts nachholen."
+        },
+        {
+          "title": "Belohnungen, gemeinsam gewählt",
+          "text": "Jede Aufgabe bringt Punkte für Belohnungen, auf die sich der Haushalt geeinigt hat. Keine Ranglisten, Punkte verfallen nie."
+        },
+        {
+          "title": "Eine Einkaufsliste für alle",
+          "text": "Schnelleingabe, nach Kategorien sortiert, ein Hinweis, wenn etwas schon auf der Liste steht, und ein Essensplan zum Abstimmen."
+        }
+      ],
+      "privacyLabel": "Datenschutz",
+      "detailLabel": "App-Details",
+      "backLabel": "Zur Apps-Übersicht",
+      "availabilityTitle": "Verfügbar auf",
+      "availabilityText": "Kostenlos für Android bei Google Play. Mehr auf bonchoreno.aralel.com.",
+      "primaryCta": "Bei Google Play laden",
+      "metaDescription": "Bon-Chore-No ist Aralels kostenlose Haushalts-App für Paare, Familien und WGs: faire Reihenfolge bei Aufgaben, Punkte für gemeinsam gewählte Belohnungen und eine gemeinsame Einkaufsliste. Offline nutzbar, ohne Werbung. Für Android."
     }
   },
   "languagePrompt": {
