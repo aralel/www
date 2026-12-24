@@ -36,7 +36,7 @@
         {% include store_link.html store_key=store_key url=store_url locale=include.locale placement="catalog-card" %}
       {% endfor %}
       {% assign website_url = product.websiteUrl[include.locale] | default: product.websiteUrl %}
-{% if website_url and product.stores.size < 3 %}
+      {% if website_url and product.stores.size < 3 %}
         <a class="store-link store-link--website" href="{{ website_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t.common.openWebsite }}">
           <img src="{{ '/images/badge-website.svg' | relative_url }}" alt="" class="store-badge-image store-badge-image--website" loading="lazy">
         </a>

@@ -4,6 +4,10 @@ Running log of prompts given to Claude in this repo and what was done in respons
 
 ## 2026-12-24
 
+**Prompt:** "teleprompter website is not linked https://teleprompter.aralel.com"
+
+**Done:** `_layouts/product.html` hid the website badge when a product had 3+ stores (the teleprompter has 5). The product page now always shows it; catalog cards keep the 3-store limit. Both teleprompter pages link https://teleprompter.aralel.com (answers 200). Build and `check-site.mjs` pass. Logged under `[0.28.1]`.
+
 **Prompt:** "teleprompter is now also available in huawei appgallery https://appgallery.huawei.com/#/app/C120422343"
 
 **Done:** Huawei AppGallery added as a new store, the same way the Galaxy Store was: `huaweiAppGallery` store key / `huawei` platform in schema and `check-site.mjs`, badge `images/badge-huawei-appgallery.svg` (drawn like the Galaxy Store badge; swap in Huawei's official badge kit artwork if wanted), platform pages `huawei(_en).html` with DE/EN copy, availability sentence, HarmonyOS in structured data, `llms.txt` (Samsung was missing there too, added). `voice-following-teleprompter` gets the link (stored as `https://appgallery.huawei.com/app/C120422343`, the non-hash form, answers 200), DE/EN availability text and meta description, a news item and regenerated share images. Build and both `check-site.mjs` runs pass (118 pages); badge row and Huawei page checked in a browser, no overflow at 375px. Logged under `[0.28.0]`.

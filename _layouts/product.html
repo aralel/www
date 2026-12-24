@@ -136,8 +136,9 @@ body_class: subpage
               {% assign store_url = store[1] %}
               {% include store_link.html store_key=store_key url=store_url locale=page.locale placement="product-page" %}
             {% endfor %}
+            {% comment %} The product page always links the website; catalog cards drop it when there are 3+ stores. {% endcomment %}
             {% assign website_url = product.websiteUrl[page.locale] | default: product.websiteUrl %}
-{% if website_url and product.stores.size < 3 %}
+            {% if website_url %}
               <a class="store-link store-link--website" href="{{ website_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t.common.openWebsite }}">
                 <img src="{{ '/images/badge-website.svg' | relative_url }}" alt="" class="store-badge-image store-badge-image--website" loading="lazy">
               </a>
