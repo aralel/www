@@ -28,7 +28,7 @@
           "platforms": {
             "type": "array",
             "uniqueItems": true,
-            "items": { "enum": ["iphone", "ipad", "android", "amazon", "samsung", "desktop", "website", "shopify"] }
+            "items": { "enum": ["iphone", "ipad", "android", "amazon", "samsung", "huawei", "desktop", "website", "shopify"] }
           },
           "accent": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
           "accentStrong": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
@@ -43,6 +43,7 @@
               "testFlight": { "type": "string", "pattern": "^https://testflight\\.apple\\.com/join/", "description": "Public TestFlight beta invitation; implies iphone or ipad" },
               "amazonAppstore": { "type": "string", "format": "uri" },
               "samsungGalaxyStore": { "type": "string", "format": "uri" },
+              "huaweiAppGallery": { "type": "string", "pattern": "^https://appgallery\\.huawei\\.com/app/C[0-9]+$" },
               "shopifyAppStore": { "type": "string", "pattern": "^https://apps\\.shopify\\.com/" }
             }
           },

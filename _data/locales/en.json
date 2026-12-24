@@ -49,6 +49,10 @@
       "title": "Aralel on the Galaxy Store",
       "description": "Aralel apps available on Samsung devices through the Galaxy Store."
     },
+    "huawei": {
+      "title": "Aralel on Huawei AppGallery",
+      "description": "Aralel apps available on Huawei devices through Huawei AppGallery."
+    },
     "shopify": {
       "title": "Aralel on the Shopify App Store",
       "description": "Aralel apps available as Shopify apps through the Shopify App Store."
@@ -107,6 +111,7 @@
     "appleAria": "Open on the App Store",
     "amazonAria": "Open on Amazon Appstore",
     "samsungAria": "Open on Galaxy Store",
+    "huaweiAria": "Open on Huawei AppGallery",
     "shopifyAria": "Open in the Shopify App Store",
     "appleEyebrow": "Download on the",
     "appleLabel": "App Store",
@@ -161,6 +166,7 @@
       "android": "Android",
       "amazon": "Amazon",
       "samsung": "Samsung",
+      "huawei": "Huawei",
       "desktop": "Desktop",
       "website": "Website",
       "shopify": "Shopify"
@@ -190,6 +196,11 @@
         "kicker": "Platforms",
         "heroTitle": "Products on the Galaxy Store",
         "heroText": "Aralel products currently available on the Samsung Galaxy Store for Galaxy devices."
+      },
+      "huawei": {
+        "kicker": "Platforms",
+        "heroTitle": "Products on Huawei AppGallery",
+        "heroText": "Aralel products currently available on Huawei AppGallery for Huawei phones and tablets."
       },
       "website": {
         "kicker": "Platforms",
@@ -1290,8 +1301,8 @@
       "detailLabel": "App Details",
       "backLabel": "Back to Apps",
       "availabilityTitle": "Available On",
-      "availabilityText": "Available for iPad on the App Store, for Android on Google Play, the Samsung Galaxy Store and the Amazon Appstore, and on the web.",
-      "metaDescription": "Voice-following Teleprompter is Aralel's teleprompter for iPad, Android, Samsung Galaxy and Amazon Fire devices — for speeches, sermons, Quran and Bible recitation, lessons and songs — with large type and text that follows your voice."
+      "availabilityText": "Available for iPad on the App Store, for Android on Google Play, the Samsung Galaxy Store, the Amazon Appstore and Huawei AppGallery, and on the web.",
+      "metaDescription": "Voice-following Teleprompter is Aralel's teleprompter for iPad, Android, Samsung Galaxy, Amazon Fire and Huawei devices — for speeches, sermons, Quran and Bible recitation, lessons and songs — with large type and text that follows your voice."
     },
     "llm-on-demand": {
       "name": "LLM On Demand",

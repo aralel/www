@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="59" viewBox="0 0 200 59">
+  <rect width="200" height="59" rx="8" fill="#000"/>
+  <rect x="0.5" y="0.5" width="199" height="58" rx="7.5" fill="none" stroke="#A6A6A6" stroke-width="1"/>
+  <rect x="14" y="13" width="33" height="33" rx="8" fill="#C8102E"/>
+  <path d="M23.5 22h14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25.5 26.5c0 7.5 10 7.5 10 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="56" y="22" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10" fill="#fff" letter-spacing="0.5">EXPLORE IT ON</text>
+  <text x="56" y="43" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#fff">AppGallery</text>
+</svg>

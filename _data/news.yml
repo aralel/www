@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-24
+  product: voice-following-teleprompter
+  de:
+    title: "Voice-following Teleprompter jetzt in der Huawei AppGallery"
+    text: "Der Teleprompter, dessen Text Ihrer Stimme folgt, ist jetzt auch in der Huawei AppGallery für Huawei-Smartphones und -Tablets erhältlich."
+  en:
+    title: "Voice-following Teleprompter now on Huawei AppGallery"
+    text: "The teleprompter whose text follows your voice is now also available on Huawei AppGallery for Huawei phones and tablets."
+
 - date: 2026-12-23
   product: bon-chore-no
   de:

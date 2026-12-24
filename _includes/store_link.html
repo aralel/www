@@ -3,6 +3,7 @@
 {% assign apple_badge = "/images/badge-app-store.svg" %}
 {% assign amazon_badge = "/images/badge-amazon-appstore-en.png" %}
 {% assign samsung_badge = "/images/badge-galaxy-store.svg" %}
+{% assign huawei_badge = "/images/badge-huawei-appgallery.svg" %}
 {% assign shopify_badge = "/images/badge-shopify-app-store.svg" %}
 {% if include.locale == "de" %}
   {% assign amazon_badge = "/images/badge-amazon-appstore-de.png" %}
@@ -40,6 +41,10 @@
 {% elsif include.store_key == "samsungGalaxyStore" %}
   <a class="store-link store-link--samsung" href="{{ attributed_store_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t.stores.samsungAria }}">
     <img src="{{ samsung_badge | relative_url }}" alt="" class="store-badge-image store-badge-image--samsung" loading="lazy">
+  </a>
+{% elsif include.store_key == "huaweiAppGallery" %}
+  <a class="store-link store-link--huawei" href="{{ attributed_store_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t.stores.huaweiAria }}">
+    <img src="{{ huawei_badge | relative_url }}" alt="" class="store-badge-image store-badge-image--huawei" loading="lazy">
   </a>
 {% elsif include.store_key == "shopifyAppStore" %}
   <a class="store-link store-link--shopify" href="{{ attributed_store_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t.stores.shopifyAria }}">

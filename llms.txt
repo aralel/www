@@ -49,6 +49,8 @@ Aralel GmbH is a software studio based in Aachen, Germany, building web, mobile,
 - [iPhone / iOS]({{ site.url }}/iphone_en.html)
 - [Android]({{ site.url }}/android_en.html)
 - [Amazon Appstore]({{ site.url }}/amazon_en.html)
+- [Samsung Galaxy Store]({{ site.url }}/samsung_en.html)
+- [Huawei AppGallery]({{ site.url }}/huawei_en.html)
 - [Desktop]({{ site.url }}/desktop_en.html)
 - [Websites]({{ site.url }}/websites_en.html)
 - [Shopify App Store]({{ site.url }}/shopify_en.html)

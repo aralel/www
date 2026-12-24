@@ -49,6 +49,7 @@ body_class: subpage
     {% when "android" %}{% assign platform_names = platform_names | append: "Android, " %}
     {% when "amazon" %}{% assign platform_names = platform_names | append: "Amazon Fire, " %}
     {% when "samsung" %}{% unless product.platforms contains "android" %}{% assign platform_names = platform_names | append: "Android, " %}{% endunless %}
+    {% when "huawei" %}{% assign platform_names = platform_names | append: "HarmonyOS, " %}
     {% when "desktop" %}{% assign platform_names = platform_names | append: "macOS, " %}
     {% when "website" %}{% assign platform_names = platform_names | append: "Web, " %}
     {% when "shopify" %}{% unless product.platforms contains "website" %}{% assign platform_names = platform_names | append: "Web (Shopify), " %}{% endunless %}

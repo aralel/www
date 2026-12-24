@@ -152,6 +152,10 @@
       "de": "/images/og/page-samsung_de.jpg",
       "en": "/images/og/page-samsung_en.jpg"
     },
+    "huawei": {
+      "de": "/images/og/page-huawei_de.jpg",
+      "en": "/images/og/page-huawei_en.jpg"
+    },
     "shopify": {
       "de": "/images/og/page-shopify_de.jpg",
       "en": "/images/og/page-shopify_en.jpg"
