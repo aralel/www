@@ -10,5 +10,33 @@
         "C8:1C:4F:C6:F9:65:E3:57:F1:66:DB:52:23:8C:9C:86:9D:FC:14:72:2E:A6:51:50:98:E8:C5:5B:0C:58:F9:17"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aralel.bonchoreno",
+      "sha256_cert_fingerprints": [
+        "DE:4C:33:85:FD:34:7D:0A:95:17:2E:DC:10:FB:3E:15:71:FF:17:0E:7B:A3:AC:F4:72:30:E5:4F:CE:C6:C9:6A",
+        "52:87:52:14:D0:A7:06:AA:9D:98:79:17:10:DA:19:BD:18:18:3F:B3:A3:72:6B:E1:6C:49:C9:98:6B:87:36:E9",
+        "EB:15:6E:52:F5:74:AD:0D:81:A5:25:F9:AE:36:EB:13:C9:73:7A:17:1F:48:DA:12:29:C0:DD:13:6D:6E:16:3C"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ehsana.app",
+      "sha256_cert_fingerprints": [
+        "53:21:B5:B8:45:FF:45:BE:1A:D7:D8:11:45:04:98:28:93:95:A6:AE:28:4D:2B:79:16:BE:94:F7:D6:5C:8E:CA",
+        "93:EE:94:D9:A5:35:8D:66:4A:42:15:3F:CD:0E:43:A8:36:19:00:76:B3:AA:91:4E:B2:81:81:9E:45:9E:EE:79",
+        "37:C4:47:56:34:09:63:B8:AF:5A:F8:46:05:87:FB:AA:DD:62:4E:68:CA:3D:39:B9:56:EC:66:EC:57:5E:3E:5A"
+      ]
+    }
   }
 ]
