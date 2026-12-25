@@ -1446,8 +1446,8 @@
       "detailLabel": "App Details",
       "backLabel": "Back to apps",
       "availabilityTitle": "Available on",
-      "availabilityText": "Available for Android on Google Play. The beta for iPhone and Apple Watch is open on TestFlight.",
-      "metaDescription": "Adenal is Aralel's free caffeine and sleep tracker: see how much caffeine is in your body, when it is safe to sleep, and how your coffee timing affects your sleep."
+      "availabilityText": "Available for iPhone and Apple Watch on the App Store and for Android on Google Play.",
+      "metaDescription": "Adenal is Aralel's free caffeine and sleep tracker: see how much caffeine is in your body, when it is safe to sleep, and how your coffee timing affects your sleep. For iPhone, Apple Watch and Android."
     },
     "abgin": {
       "name": "Abgin",

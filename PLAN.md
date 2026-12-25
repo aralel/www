@@ -2,6 +2,16 @@
 
 Running log of prompts given to Claude in this repo and what was done in response. Newest entries first.
 
+## 2026-12-25
+
+**Prompt:** "add an animated funny 404 page"
+
+**Done:** New `404.html` (default layout, `noindex`, page-scoped CSS and JS inline; CSP allows that). One file for both languages because GitHub Pages serves a single 404: German if the missing path is a `.html` without `_en`, English for `_en`/`/en` paths, otherwise the stored `aralel_language` or the browser language. All links are root-absolute. Checked with a local server that returns 404.html for missing paths: status 404, correct language and title for `/apps/does-not-exist_en.html` (desktop) and `/apps/gibt-es-nicht.html` (375px, no overflow), no console errors. Build and both `check-site.mjs` runs pass (119 pages). Known limit: the header and footer stay English on the German version (they are rendered once at build time). Logged under `[0.29.0]`.
+
+**Prompt:** "adenal is published on https://apps.apple.com/us/app/adenal/id6828829006"
+
+**Done:** `adenal` swaps its TestFlight link for the App Store link (answers 200; the listing is iPhone + Apple Watch, so platforms stay `iphone`, `android`, `website`), DE/EN availability text and meta description updated, news item added. Share images unchanged (platforms did not change). Build and both `check-site.mjs` runs pass; the App Store badge renders on the product pages and Adenal is on the iPhone page. Logged under `[0.28.2]`.
+
 ## 2026-12-24
 
 **Prompt:** "teleprompter website is not linked https://teleprompter.aralel.com"

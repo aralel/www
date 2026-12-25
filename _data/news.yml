@@ -2,6 +2,15 @@
 # Newest first. `product` (optional) links the item to a product page and shows its icon.
 # Dates are when the release went live on this site (see CHANGELOG.md).
 
+- date: 2026-12-25
+  product: adenal
+  de:
+    title: "Adenal jetzt im App Store"
+    text: "Der Koffein- und Schlaf-Tracker Adenal ist jetzt für iPhone und Apple Watch im App Store erhältlich, zusätzlich zu Android bei Google Play."
+  en:
+    title: "Adenal now on the App Store"
+    text: "The caffeine and sleep tracker Adenal is now available for iPhone and Apple Watch on the App Store, in addition to Android on Google Play."
+
 - date: 2026-12-24
   product: voice-following-teleprompter
   de:

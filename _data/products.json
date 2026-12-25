@@ -457,8 +457,8 @@
       "iconUrl": "/images/products/adenal.png",
       "iconSourceUrl": "https://play-lh.googleusercontent.com/NqPTa4kkIQRLyKiOzmYopVwZ3TxaJCrhc5OghUHgfWZu5g1iHjGciZvSBm4c7HCYQ4kX6p1cJfCHPhaEFa3M",
       "stores": {
-        "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.adenal",
-        "testFlight": "https://testflight.apple.com/join/BPc2Y7Sj"
+        "appStore": "https://apps.apple.com/us/app/adenal/id6828829006",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.aralel.adenal"
       },
       "websiteUrl": "https://adenal.aralel.com",
       "privacyUrl": {
